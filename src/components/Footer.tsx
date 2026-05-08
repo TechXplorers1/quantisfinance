@@ -51,7 +51,7 @@ const Footer = () => (
       <div className="border-t border-border pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
         <div className="flex flex-col gap-2 items-center md:items-start text-muted-foreground text-xs">
           <p>© 2026 Quantis Finance. All rights reserved.</p>
-          <p>Developed by Techxplorers PVT Limited</p>
+          <p>Developed by <a href="https://techxplorers.in/" className="text-xs text-muted-foreground hover:text-foreground transition-colors link-underline">Techxplorers PVT Limited</a></p>
         </div>
         <div className="flex gap-6">
           {["Twitter", "LinkedIn", "Instagram"].map((s) => (
